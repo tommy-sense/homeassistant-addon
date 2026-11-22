@@ -1,5 +1,11 @@
 # TOMMY
 
+## 8.1.1
+
+### Minor Changes
+
+- Wi-Fi channel utilization is now measured on demand
+
 ## 8.1.0
 
 ### Major Changes
