@@ -1,5 +1,16 @@
 # TOMMY
 
+## 8.2.0
+
+### Major Changes
+
+- Docker on macOS and Windows is now supported.
+- ESPHome devices can now use Online Coordination.
+
+### Minor Changes
+
+- The dashboard shows devices that are online but can't reach the server, with the likely cause.
+
 ## 8.1.2
 
 ### Minor Changes
