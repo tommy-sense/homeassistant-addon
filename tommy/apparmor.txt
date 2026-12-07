@@ -37,6 +37,8 @@ profile tommysense-homeassistant-addon flags=(attach_disconnected,mediate_delete
 
   # Data directory
   /data/** rw,
+  /share/tommy/ rw,
+  /share/tommy/** rwk,
   /share/tommy-zero/ rw,
   /share/tommy-zero/** rwk,
 
@@ -130,8 +132,8 @@ profile tommysense-homeassistant-addon flags=(attach_disconnected,mediate_delete
     /data/** rw,
 
     # Config directory shared by the stable and beta add-on
-    /share/tommy-zero/ rw,
-    /share/tommy-zero/** rwk,
+    /share/tommy/ rw,
+    /share/tommy/** rwk,
   
     # Application files
     /app/** rwix,

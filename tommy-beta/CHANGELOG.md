@@ -1,5 +1,12 @@
 # TOMMY
 
+## 8.2.1
+
+### Minor Changes
+
+- UI improvements
+- Bug fixes
+
 ## 8.2.0
 
 ### Major Changes
@@ -53,7 +60,7 @@
 
 ### Minor Changes
 
-- The Home Assistant app now keeps its configuration in `/share/tommy-zero`, shared by TOMMY Zero and TOMMY Zero (beta), so you can stop one and start the other without setting everything up again.
+- The Home Assistant app now keeps its configuration in `/share/tommy-zero`, shared by TOMMY and TOMMY (beta), so you can stop one and start the other without setting everything up again.
 - The ESPHome component now builds only with tested ESPHome versions. Set `allow_untested_esphome: true` to build with other versions
 - The devices section of each zone and group now shows its access point and a diagram of how well the devices hear each other and the access point.
 - Zones now keep sensing when the connection between devices is weak, where they previously showed no signal. Detection can react a little slower while the connection stays weak
@@ -101,7 +108,7 @@
 ### Major Changes
 
 - **Breaking change:** ESPHome 2026.10.0 is now required
-- **Breaking change:** New installations no longer get a trial license automatically. Get a free trial key at https://www.tommysense.com/zero/trial and enter it under Settings > License. Existing installations keep their license key
+- **Breaking change:** New installations no longer get a trial license automatically. Get a free trial key at https://www.tommysense.com/trial and enter it under Settings > License. Existing installations keep their license key
 - Added shared sensor support
 - Added an option to force 2.4GHz or 5GHz on the ESP32-C5
 - Added signal stabilization

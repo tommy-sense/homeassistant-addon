@@ -1,4 +1,4 @@
-# TOMMY Zero (beta)
+# TOMMY (beta)
 
 ## Configure the Add-on
 
@@ -19,4 +19,4 @@ If you open the dashboard on port 8089 through your own reverse proxy and it cha
 
 For complete installation instructions and additional configuration options, visit the official documentation:
 
-**[TOMMY Zero Documentation](https://www.tommysense.com/docs)**
+**[TOMMY Documentation](https://www.tommysense.com/docs)**
